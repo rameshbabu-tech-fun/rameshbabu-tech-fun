@@ -28,7 +28,8 @@ I design and build Spring Boot microservices and data-heavy platforms for large 
 ### 🚀 Featured projects
 
 <!-- Add pinned portfolio projects here as they are published -->
-_Portfolio projects in progress: a banking-style Spring Boot microservices app and a Spring AI app. Check back soon._
+- **[bankflow](https://github.com/rameshbabu-tech-fun/bankflow)**: a retail-banking microservices platform (accounts, transfers on a double-entry ledger, Kafka notifications) built with Java 25, Spring Boot 4.1, PostgreSQL, Kafka and Keycloak. _In active development._
+- _Coming next: a Spring AI app._
 
 ### 📜 Certifications
 
