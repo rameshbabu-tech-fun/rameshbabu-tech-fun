@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Rameshbabu Ragunathan 👋
 
-<!--
-**rameshbabu-tech-fun/rameshbabu-tech-fun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Java Backend Engineer · Spring Boot Microservices · AWS · GenAI with Spring AI**
+📍 Charlotte, NC area · 22 years building backend systems for banking and financial services
 
-Here are some ideas to get you started:
+I design and build Spring Boot microservices and data-heavy platforms for large US banks and financial firms (Wells Fargo, Bank of America, Citigroup, TIAA): REST APIs, complex JPA and SQL data access, batch and event-driven processing with Kafka, deployed on AWS and Kubernetes. Lately I've been adding GenAI features to Java services with **Spring AI, RAG and the Claude API**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 What I work with
+
+| Area | Tools |
+|---|---|
+| Java & Spring | Java 8 → 21, Spring Boot 3.x, Spring Data JPA, Hibernate, Spring Security, Spring Cloud, Spring Batch 5, OAuth 2.0 / JWT |
+| Data | MS SQL Server (T-SQL, stored procedures), Oracle (PL/SQL), MongoDB, Hadoop / Spark |
+| Messaging | Kafka |
+| Cloud & containers | AWS (EKS, Fargate, Lambda, S3, SQS, SNS, API Gateway), Docker, Kubernetes, OpenShift |
+| GenAI | Spring AI, RAG, LLM integration, Claude API, MCP |
+| Front end | Angular, TypeScript |
+| Delivery | Maven, Gradle, Jenkins, GitHub Actions, SonarQube, JUnit 5, Mockito, TDD |
+
+### 💼 Highlights
+
+- Built and run Spring Boot microservices for an enterprise platform used by **200,000+ employees a year**, serving up to **27,000 requests per minute**
+- Designed a **GenAI policy-analysis microservice** that uses RAG to flag contradictions across a document library
+- Led a **Java 11 → 17 and Spring Boot 2.7 → 3.2 migration** across a microservices platform
+- Built a **market-risk data platform** for a global Tier-1 bank and moved it from on-premises servers to **AWS EKS and Fargate**
+- Lead developer on a **financial-crime entity-screening service** (sanctions, PEP and watchlist data covering millions of profiles)
+
+### 🚀 Featured projects
+
+<!-- Add pinned portfolio projects here as they are published -->
+_Portfolio projects in progress: a banking-style Spring Boot microservices app and a Spring AI app. Check back soon._
+
+### 📜 Certifications
+
+AWS Certified Cloud Practitioner · Red Hat Cloud-Native Development Foundations · HackerRank Java (Advanced) & SQL · Anthropic Academy: AI Fluency & Claude 101 · Sun Certified Java Programmer
+
+### 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rameshbaburagu-0A66C2?logo=linkedin)](https://www.linkedin.com/in/rameshbaburagu)
