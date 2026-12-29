@@ -45,7 +45,9 @@ Things I build or plan to build outside work, to try new tech:
 
 ### 📜 Certifications
 
-AWS Certified Cloud Practitioner · Red Hat Cloud-Native Development Foundations · HackerRank Java (Advanced) & SQL · Anthropic Academy: AI Fluency & Claude 101 · Sun Certified Java Programmer
+**Cloud and Java:** AWS Certified Cloud Practitioner · Red Hat Cloud-Native Development Foundations · HackerRank Java (Advanced) & SQL · Sun Certified Java Programmer
+
+**AI engineering (Anthropic Academy, 2026):** [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) · [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol) · [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action) · [AI Fluency: Framework and Foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations)
 
 ### 📫 Connect
 
