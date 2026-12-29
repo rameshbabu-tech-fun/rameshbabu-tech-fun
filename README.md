@@ -31,6 +31,18 @@ I design and build Spring Boot microservices and data-heavy platforms for large 
 - **[bankflow](https://github.com/rameshbabu-tech-fun/bankflow)**: a retail-banking microservices platform (accounts, transfers on a double-entry ledger, Kafka notifications) built with Java 25, Spring Boot 4.1, PostgreSQL, Kafka and Keycloak. _In active development._
 - _Coming next: a Spring AI app._
 
+### 🧪 Side projects (for fun and learning)
+
+Things I build or plan to build outside work, to try new tech:
+
+- 🧹 **Desktop Cleaner** (Python): finds duplicate and big old files and moves them to the Trash or Recycle Bin, on macOS and Windows. _Built._
+- 🌳 **Family Tree**: an interactive family tree where each person is a card with a photo, linked to parents, spouse and kids. Web first, then Android. _Upcoming._
+- 🏏 **Tournament Team App** (React Native, Firebase): rosters, schedules, team chat and score alerts. _Upcoming._
+- 🎮 **Kids' Learning Game** (TypeScript, Phaser): math and spelling mini-games. _Upcoming._
+- 💰 **Personal Finance Assistant** (Python, Claude API): upload a bank CSV, sort spending and ask questions about it. _Upcoming._
+- 📈 **Weather and Stock Dashboard** (Next.js): live charts in one place. _Upcoming._
+- 🗣️ **Spanish Practice Buddy** (Python, Claude API, browser speech): a conversation partner for learning Spanish. _Upcoming._
+
 ### 📜 Certifications
 
 AWS Certified Cloud Practitioner · Red Hat Cloud-Native Development Foundations · HackerRank Java (Advanced) & SQL · Anthropic Academy: AI Fluency & Claude 101 · Sun Certified Java Programmer
