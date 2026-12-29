@@ -35,7 +35,7 @@ I design and build Spring Boot microservices and data-heavy platforms for large 
 
 Things I build or plan to build outside work, to try new tech:
 
-- 🧹 **Desktop Cleaner** (Python): finds duplicate and big old files and moves them to the Trash or Recycle Bin, on macOS and Windows. _Built._
+- 🧹 **[Desktop Cleaner](https://github.com/rameshbabu-tech-fun/desktop-cleaner)** (Python): finds duplicate and big old files and moves them to the Trash or Recycle Bin, on macOS and Windows. _Built._
 - 🌳 **Family Tree**: an interactive family tree where each person is a card with a photo, linked to parents, spouse and kids. Web first, then Android. _Upcoming._
 - 🏏 **Tournament Team App** (React Native, Firebase): rosters, schedules, team chat and score alerts. _Upcoming._
 - 🎮 **Kids' Learning Game** (TypeScript, Phaser): math and spelling mini-games. _Upcoming._
