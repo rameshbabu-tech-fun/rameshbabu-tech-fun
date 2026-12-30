@@ -37,6 +37,7 @@ Things I build or plan to build outside work, to try new tech:
 
 - 🧹 **[Desktop Cleaner](https://github.com/rameshbabu-tech-fun/desktop-cleaner)** (Python): finds duplicate and big old files and moves them to the Trash or Recycle Bin, on macOS and Windows. _Built._
 - 🖥️ **[Process Viewer](https://github.com/rameshbabu-tech-fun/process-viewer)** (C): a small Mac Terminal app that lists running programs with their CPU, memory and thread counts. _Built._
+- 🔥 **[Trending Dashboard](https://github.com/rameshbabu-tech-fun/trending-dashboard)** (Python): a browser app that shows what's trending by category, pulling from Google News, Google Trends and Hacker News. _Built._
 - 🌳 **Family Tree**: an interactive family tree where each person is a card with a photo, linked to parents, spouse and kids. Web first, then Android. _Upcoming._
 - 🏏 **Tournament Team App** (React Native, Firebase): rosters, schedules, team chat and score alerts. _Upcoming._
 - 🎮 **Kids' Learning Game** (TypeScript, Phaser): math and spelling mini-games. _Upcoming._
